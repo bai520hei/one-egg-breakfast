@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e.svg)
+![rank](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/bai520hei/one-egg-breakfast/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e/bai520hei/one-egg-breakfast/reward.svg)
+
+[make.fun bounty](https://make.fun/bounty/u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e)
+
 # One Egg, One Seriously Upgraded Breakfast
 
 A single-line entry for the make.fun contest "One Egg, One Seriously Upgraded Breakfast".
