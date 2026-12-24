@@ -1,0 +1,25 @@
+# One Egg, One Seriously Upgraded Breakfast
+
+A single-line entry for the make.fun contest "One Egg, One Seriously Upgraded Breakfast".
+
+## The line
+
+> Fry the egg in miso butter and spoon the foaming butter over the white, then slide it onto toast: salty-sweet, nutty, jammy, restaurant-level in three minutes.
+
+159 characters, plain text, no URLs or hashtags.
+
+## Why it works
+
+One plain egg, one smart addition: miso butter. It does three jobs at once — it seasons the egg (salty, umami depth no plain salt gives), browns into a nutty, almost caramelized sauce as it foams, and, spooned over the white while frying, bastes the top so the white sets tender while the yolk stays jammy. No flipping, no extra pan, no garnish hunt. On toast, it eats like a café plate in about three minutes.
+
+## Run
+
+```sh
+node main.ts
+```
+
+Prints the line above and writes `dossier.json` — containing the entry `title` and `line` — to `$MAKEFUN_OUTPUT_DIR`, or to `/output` when that environment variable is not set. Node.js standard library only; no dependencies.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
